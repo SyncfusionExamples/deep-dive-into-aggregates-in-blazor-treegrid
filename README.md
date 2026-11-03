@@ -16,7 +16,7 @@ This sample demonstrates how to configure and display aggregates in a Syncfusion
 ## Prerequisites
 
 - Visual Studio 2026 or Visual Studio Code
-- .NET SDK compatible with the project's target framework (.NET 10.0 or later)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ## How to Run the Project
 
