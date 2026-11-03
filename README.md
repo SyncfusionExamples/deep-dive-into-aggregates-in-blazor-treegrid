@@ -15,20 +15,20 @@ This sample demonstrates how to configure and display aggregates in a Syncfusion
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
+- Visual Studio 2026 or Visual Studio Code
 - .NET SDK compatible with the project's target framework (.NET 10.0 or later)
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
-2. Open the solution file:
+2. Open the project file:
 
-   `DeepDivetoAggregate.sln`
+   `DeepDivetoAggregate.csproj`
 
 3. Restore all NuGet packages.
-4. Build the solution.
+4. Build the project.
 5. Run the application using **Ctrl+F5**.
 
 **Visual Studio Code**
